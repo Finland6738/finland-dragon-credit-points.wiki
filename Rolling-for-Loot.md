@@ -10,7 +10,9 @@ You need the addon active: only raiders with the addon can answer and roll, and 
 
 ## The popup
 
-![Item popup](https://raw.githubusercontent.com/wiki/Finland6738/finland-dragon-credit-points/images/fdcp-roll-popup.webp)
+![Roll popup: three buttons and the upgrade badge](https://raw.githubusercontent.com/wiki/Finland6738/finland-dragon-credit-points/images/fdcp-roll-popup-en.webp)
+
+*Mockup, not an in-game screenshot.*
 
 From top to bottom:
 
